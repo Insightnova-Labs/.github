@@ -27,7 +27,12 @@ To build a comprehensive learning ecosystem that supports aspiring data and AI p
 
 Our curriculum is designed around eight specialised career pathways, supported by structured learning roadmaps and progressive skill development.
 
-Career pathway roadmaps are currently being prepared for publication.
+### Master Career Roadmap
+
+Explore eight specialised career pathways and discover
+the right learning journey for your career goals.
+
+[View the Master Career Roadmap](https://github.com/Insightnova-Labs/career-roadmaps)
 
 ## Start Learning
 
